@@ -87,7 +87,7 @@
     }
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "^3.18.5",
+    "@deepseek-ai/schemastery": "^3.20.0",
     "sherpa-onnx": "^1.13.6",
     "sherpa-onnx-node": "1.13.6"
   },
@@ -96,16 +96,16 @@
     "react": "^18.2.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "^4.0.5",
+    "@deepseek-ai/cordis": "^4.2.0",
     "@deepseek-ai/dsh-host-webserver": "0.1.5-rc.3",
     "@deepseek-ai/dsh-llm": "0.1.5-rc.3",
     "@deepseek-ai/dsh-settings": "0.1.5-rc.1",
     "@deepseek-ai/dsh-system-prompt": "0.1.5-rc.3",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
     "esbuild": "^0.28.2",
     "msedge-tts": "^2.1.1",
-    "playwright-core": "1.65.0",
+    "playwright-core": "1.66.0",
     "typescript": "^5.9.2"
   },
   "keywords": [
